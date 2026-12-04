@@ -43,7 +43,7 @@ Disponible à :
  
 | Projet | Description | Technologies |
 |---|---|---|
-| [Jeu du Memory]([LIEN-DU-DEPOT](https://github.com/KemJu/Eni-Memory-Justine.git)) | Site multi-pages avec jeu de paires de cartes généré en JavaScript | HTML, CSS, JavaScript |
+| [Jeu du Memory](https://github.com/KemJu/Eni-Memory-Justine.git) | Site multi-pages avec jeu de paires de cartes généré en JavaScript | HTML, CSS, JavaScript |
  
 *(D’autres projets arrivent au fil de la formation.)*
  
@@ -102,7 +102,7 @@ I'm looking for an **unpaid internship from April 12 to June 4, 2027** (front-en
  
 | Project | Description | Technologies |
 |---|---|---|
-| [Memory Game](REPO-LINK) | Multi-page website with a card-matching game built in JavaScript | HTML, CSS, JavaScript |
+| [Memory Game](https://github.com/KemJu/Eni-Memory-Justine.git) | Multi-page website with a card-matching game built in JavaScript | HTML, CSS, JavaScript |
  
 *(More projects are coming as the course goes on.)*
  
