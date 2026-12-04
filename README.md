@@ -43,7 +43,8 @@ Disponible à :
  
 | Projet | Description | Technologies |
 |---|---|---|
-| [Jeu du Memory](https://github.com/KemJu/Eni-Memory-Justine.git) | Site multi-pages avec jeu de paires de cartes généré en JavaScript | HTML, CSS, JavaScript |
+| [Jeu du Memory](https://github.com/KemJu/Eni-Memory-Justine.git) | Site multi-pages avec jeu de paires de cartes en JavaScript | HTML, CSS, JavaScript |
+| [Site Wordpress vitrine Pairen](https://pairen.fr) | Site multi-pages présentant l'entreprise Pairen | Wordpress, Figma, Lovable pour les logiciels présentés |
  
 *(D’autres projets arrivent au fil de la formation.)*
  
@@ -103,6 +104,7 @@ I'm looking for an **unpaid internship from April 12 to June 4, 2027** (front-en
 | Project | Description | Technologies |
 |---|---|---|
 | [Memory Game](https://github.com/KemJu/Eni-Memory-Justine.git) | Multi-page website with a card-matching game built in JavaScript | HTML, CSS, JavaScript |
+| [Site Wordpress vitrine Pairen](https://pairen.fr) | Multi-page website for Pairen | Wordpress, Figma, Lovable for the projects introduced within |
  
 *(More projects are coming as the course goes on.)*
  
