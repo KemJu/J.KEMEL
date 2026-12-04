@@ -9,13 +9,20 @@ Bonjour, je suis Justine (Tiva) !
 
 🔎 **Je cherche un stage du 12 avril au 4 juin 2027** (développement web front-end / back-end)
 ✉️ [LinkedIn](https://www.linkedin.com/in/VOTRE-PROFIL)
-Disponible à : 
-📍 Rennes 
-📍 Nantes 
-📍 Saint-Nazaire 
-📍 Brest 
-📍 Montpellier 
-📍 Ouverte au télétravail également!
+Disponible à :   
+
+📍 Rennes   
+
+📍 Nantes   
+
+📍 Saint-Nazaire   
+
+📍 Brest   
+
+📍 Montpellier   
+
+📍 Ouverte au télétravail également!  
+
  
 ---
  
@@ -61,13 +68,20 @@ Web and mobile web development student at ENI, changing careers after a backgrou
 I'm looking for an **unpaid internship from April 12 to June 4, 2027** (front-end / back-end web development)
 ✉️ [LinkedIn](https://www.linkedin.com/in/justine-tiva-kemel-48045033b/)
  
-**Available in:**
-📍 Rennes
-📍 Nantes
-📍 Saint-Nazaire
-📍 Brest
-📍 Montpellier
-📍 Also open to remote work!
+**Available in:**  
+
+📍 Rennes  
+
+📍 Nantes  
+
+📍 Saint-Nazaire  
+
+📍 Brest  
+
+📍 Montpellier  
+
+📍 Also open to remote work!  
+
  
 ---
  
