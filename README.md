@@ -9,7 +9,13 @@ Bonjour, je suis Justine (Tiva) !
 
 🔎 **Je cherche un stage du 12 avril au 4 juin 2027** (développement web front-end / back-end)
 ✉️ [LinkedIn](https://www.linkedin.com/in/VOTRE-PROFIL)
-Disponible à : 📍 Rennes 📍 Nantes 📍 Saint-Nazaire 📍 Brest 📍 Montpellier 📍 Ouverte au télétravail également!
+Disponible à : 
+📍 Rennes 
+📍 Nantes 
+📍 Saint-Nazaire 
+📍 Brest 
+📍 Montpellier 
+📍 Ouverte au télétravail également!
  
 ---
  
