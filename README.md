@@ -8,7 +8,7 @@ Bonjour, je suis Justine (Tiva) !
  
 
 🔎 **Je cherche un stage du 12 avril au 4 juin 2027** (développement web front-end / back-end)
-✉️ [LinkedIn](https://www.linkedin.com/in/VOTRE-PROFIL)
+✉️ [LinkedIn](www.linkedin.com/in/justine-tiva-kemel-48045033b)
 Disponible à :   
 
 📍 Rennes   
